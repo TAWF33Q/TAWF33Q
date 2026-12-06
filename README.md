@@ -27,7 +27,7 @@
 
 | المشروع | الوصف |
 |---|---|
-| **FileHound** 🐶 | محرك بحث ذكي في ملفات جهازك: يبحث في الأسماء والمحتوى وداخل الصور والأرشيفات، ويفهم المعنى بالعربية والإنجليزية — دون إنترنت. <br>*Smart offline file search for Windows: names, content, OCR, archives and semantic search in Arabic & English.* |
+| [**FileHound** 🐶](https://github.com/TAWF33Q/FileHound-App) | محرك بحث ذكي في ملفات جهازك: يبحث في الأسماء والمحتوى وداخل الصور والأرشيفات، ويفهم المعنى بالعربية والإنجليزية — دون إنترنت. <br>*Smart offline file search for Windows: names, content, OCR, archives and semantic search in Arabic & English.* <br>📥 [تحميل · Download](https://github.com/TAWF33Q/FileHound-App/releases/latest) |
 
 ### 🧰 أدوات أعمل بها · Tech
 
