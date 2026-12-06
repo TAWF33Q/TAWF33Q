@@ -3,7 +3,7 @@
 # مرحبًا، أنا توفيق 👋
 ### Hi, I'm Tawfeeq
 
-**مطوّر برمجيات وتطبيقات** — أحوّل الأفكار إلى برامج حقيقية تعمل، بالعربية أولًا.
+**مطوّر برمجيات وتطبيقات** — أحوّل الأفكار إلى برامج حقيقية تعمل، بالعربية أولًا.<br>
 *Software & app developer — turning ideas into real, working software, Arabic-first.*
 
 🌐 [DesignStore](https://tawf33q.github.io/design-store/)
@@ -14,13 +14,13 @@
 
 ### 🛠️ ماذا أصنع · What I build
 
-- **تطبيقات سطح مكتب لـ Windows** — برامج احترافية تعمل دون إنترنت مع واجهات عربية كاملة.
+- **تطبيقات سطح مكتب لـ Windows** — برامج احترافية تعمل دون إنترنت مع واجهات عربية كاملة.<br>
   *Windows desktop apps — professional, offline-first software with full Arabic (RTL) interfaces.*
-- **أنظمة ومنصات ويب** — أنظمة إدارة وبوابات للمؤسسات والشركات.
+- **أنظمة ومنصات ويب** — أنظمة إدارة وبوابات للمؤسسات والشركات.<br>
   *Web systems & platforms — management systems and portals for organisations.*
-- **تطبيقات أندرويد** — تطبيقات خرائط وملاحة وأدوات ميدانية.
+- **تطبيقات أندرويد** — تطبيقات خرائط وملاحة وأدوات ميدانية.<br>
   *Android apps — maps, navigation and field tools.*
-- **ذكاء اصطناعي محلي** — بحث دلالي وقراءة النصوص من الصور (OCR) يعمل على الجهاز نفسه.
+- **ذكاء اصطناعي محلي** — بحث دلالي وقراءة النصوص من الصور (OCR) يعمل على الجهاز نفسه.<br>
   *On-device AI — semantic search and OCR that run locally, no cloud.*
 
 ### 🚀 أبرز المشاريع · Featured
